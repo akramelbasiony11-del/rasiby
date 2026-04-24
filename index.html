@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ريسبي العصائر</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 50px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #1a1a1a;
+            margin-bottom: 50px;
+            font-size: 36px;
+            letter-spacing: 1px;
+        }
+        
+        .recipe-section {
+            margin-bottom: 60px;
+            page-break-inside: avoid;
+        }
+        
+        h2 {
+            color: #2c5aa0;
+            font-size: 22px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #2c5aa0;
+            padding-bottom: 8px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        
+        th {
+            background-color: #2c5aa0;
+            color: white;
+            padding: 12px;
+            text-align: right;
+            font-weight: 600;
+            font-size: 15px;
+        }
+        
+        td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #e0e0e0;
+            text-align: right;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        tr:hover {
+            background-color: #f0f0f0;
+        }
+        
+        .ingredient-col {
+            font-weight: 500;
+            color: #333;
+            width: 55%;
+        }
+        
+        .quantity-col {
+            color: #555;
+            width: 45%;
+            font-weight: 500;
+        }
+        
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            
+            .container {
+                max-width: 100%;
+                box-shadow: none;
+                padding: 20px;
+                margin: 0;
+            }
+            
+            .recipe-section {
+                page-break-inside: avoid;
+                margin-bottom: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🥤 ريسبي العصائر</h1>
+        
+        <!-- جدول الليمون -->
+        <div class="recipe-section">
+            <h2>🍋 الليمون</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>المكون</th>
+                        <th>الكمية</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="ingredient-col">المياه</td>
+                        <td class="quantity-col">500 ملي + كب ثلج</td>
+                    </tr>
+                    <tr>
+                        <td class="ingredient-col">اللبن</td>
+                        <td class="quantity-col">50 ملي</td>
+                    </tr>
+                    <tr>
+                        <td class="ingredient-col">الليمون</td>
+                        <td class="quantity-col">3 كبار</td>
+                    </tr>
+                    <tr>
+                        <td class="ingredient-col">نعناع سيرم</td>
+                        <td class="quantity-col">20 ملي</td>
+                    </tr>
+                    <tr>
+                        <td class="ingredient-col">نعناع فريش</td>
+                        <td class="quantity-col">5 عود</td>
+                    </tr>
+                    <tr>
+                        <td class="ingredient-col">السكر</td>
+                        <td class="quantity-col">7 معالق كبار</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- جدول الجوافة -->
+        <div class="recipe-section">
+            <h2>🌴 الجوافة</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>المكون</th>
+                        <th>الكمية</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="ingredient-col">الجوافة</td>
+                        <td class="quantity-col">450 جرام</td>
+                    </tr>
+                    <tr>
+                        <td class="ingredient-col">المياه</td>
+                        <td class="quantity-col">350 ملي</td>
+                    </tr>
+                    <tr>
+                        <td class="ingredient-col">اللبن</td>
+                        <td class="quantity-col">100 جرام</td>
+                    </tr>
+                    <tr>
+                        <td class="ingredient-col">السكر</td>
+                        <td class="quantity-col">5 معالق كبار</td>
+                    </tr>
+                    <tr>
+                        <td class="ingredient-col">فانيليا بودر</td>
+                        <td class="quantity-col">نص جرام</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- جدول الفراولة -->
+        <div class="recipe-section">
+            <h2>🍓 الفراولة</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>المكون</th>
+                        <th>الكمية</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="ingredient-col">الفراولة</td>
+                        <td class="quantity-col">600 جرام</td>
+                    </tr>
+                    <tr>
+                        <td class="ingredient-col">المياه</td>
+                        <td class="quantity-col">300 ملي</td>
+                    </tr>
+                    <tr>
+                        <td class="ingredient-col">السكر</td>
+                        <td class="quantity-col">6 معالق كبار</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
