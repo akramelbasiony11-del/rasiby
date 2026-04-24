@@ -12,83 +12,81 @@
         }
         
         body {
-            font-family: 'Arial', sans-serif;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #f5f5f5;
             padding: 20px;
             line-height: 1.6;
         }
         
         .container {
-            max-width: 800px;
+            max-width: 850px;
             margin: 0 auto;
             background-color: white;
-            padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 50px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
         }
         
         h1 {
             text-align: center;
-            color: #2c3e50;
-            margin-bottom: 40px;
-            font-size: 32px;
-            border-bottom: 3px solid #3498db;
-            padding-bottom: 15px;
+            color: #1a1a1a;
+            margin-bottom: 50px;
+            font-size: 36px;
+            letter-spacing: 1px;
         }
         
         .recipe-section {
-            margin-bottom: 50px;
+            margin-bottom: 60px;
             page-break-inside: avoid;
         }
         
         h2 {
-            color: #3498db;
-            font-size: 24px;
-            margin-bottom: 20px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
+            color: #2c5aa0;
+            font-size: 22px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #2c5aa0;
+            padding-bottom: 8px;
         }
         
         table {
             width: 100%;
             border-collapse: collapse;
-            background-color: #f8f9fa;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            margin-top: 15px;
         }
         
         th {
-            background-color: #3498db;
+            background-color: #2c5aa0;
             color: white;
-            padding: 15px;
+            padding: 12px;
             text-align: right;
-            font-weight: bold;
-            font-size: 16px;
+            font-weight: 600;
+            font-size: 15px;
         }
         
         td {
-            padding: 12px 15px;
-            border-bottom: 1px solid #ddd;
+            padding: 10px 12px;
+            border-bottom: 1px solid #e0e0e0;
+            text-align: right;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
         }
         
         tr:hover {
-            background-color: #ecf0f1;
-        }
-        
-        tr:last-child td {
-            border-bottom: none;
+            background-color: #f0f0f0;
         }
         
         .ingredient-col {
-            width: 60%;
             font-weight: 500;
-            color: #2c3e50;
+            color: #333;
+            width: 55%;
         }
         
         .quantity-col {
-            width: 40%;
             color: #555;
-            text-align: right;
+            width: 45%;
+            font-weight: 500;
         }
         
         @media print {
@@ -100,11 +98,13 @@
             .container {
                 max-width: 100%;
                 box-shadow: none;
-                padding: 30px;
+                padding: 20px;
+                margin: 0;
             }
             
             .recipe-section {
                 page-break-inside: avoid;
+                margin-bottom: 40px;
             }
         }
     </style>
@@ -115,7 +115,7 @@
         
         <!-- جدول الليمون -->
         <div class="recipe-section">
-            <h2>🍋 جدول الليمون</h2>
+            <h2>🍋 الليمون</h2>
             <table>
                 <thead>
                     <tr>
@@ -154,7 +154,7 @@
         
         <!-- جدول الجوافة -->
         <div class="recipe-section">
-            <h2>🌴 جدول الجوافة</h2>
+            <h2>🌴 الجوافة</h2>
             <table>
                 <thead>
                     <tr>
@@ -189,7 +189,7 @@
         
         <!-- جدول الفراولة -->
         <div class="recipe-section">
-            <h2>🍓 جدول الفراولة</h2>
+            <h2>🍓 الفراولة</h2>
             <table>
                 <thead>
                     <tr>
